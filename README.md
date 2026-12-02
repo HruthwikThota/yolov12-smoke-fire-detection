@@ -1,0 +1,1 @@
+# yolov12-smoke-fire-detection
